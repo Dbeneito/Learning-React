@@ -11,19 +11,17 @@ export function App () {
             <TwitterFollowCrad 
                 formatUserName={format} 
                 userName="midudev" 
-                name="Miguel Ángel Durán" 
-                isFollowing />
+                name="Miguel Ángel Durán" />
 
             <TwitterFollowCrad 
                 formatUserName={format} 
                 userName="ibaillanos" 
-                name="Ibai Llanos" 
-                isFollowing={false}  />
+                name="Ibai Llanos"/>
+            
             <TwitterFollowCrad 
                 formatUserName={format} 
                 userName="kingsleague" 
-                name="Kings League"  
-                isFollowing={false} />
+                name="Kings League" />
         </div>
     )
 }
